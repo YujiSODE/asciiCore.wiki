@@ -46,14 +46,17 @@ It clears map.
 It returns the current map.
 
 #### `::asciiCore::xCoord x;` and `::asciiCore::yCoord y;`
-These command return horizontal and vertical coordinates.  
+These command return horizontal or vertical coordinates.  
 `x` and `y` are numbers.
 
 #### `::asciiCore::plot id;`
 It plots an object on map using object ID.
 
 #### `::asciiCore::setEnvX name value;` and `::asciiCore::setEnvY name value;`
-These command set environmental acceleration in the horizontal and vertical directions.  
+These command set environmental acceleration in the horizontal or vertical directions.  
 `name` is name of an environmental acceleration. `value` is value of the acceleration.
+
+#### `::asciiCore::getEnvX;` and `::asciiCore::getEnvY;`
+These command return total of environmental acceleration in the horizontal or vertical direction
 
 ####
