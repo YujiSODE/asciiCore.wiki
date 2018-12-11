@@ -84,4 +84,9 @@ It removes objects with given ID list. All objects are removed if ID list is omi
 ### `::asciiCore::ifCollision id1 id2;`
 It returns if there is collision. Returned value is true when there is collision. `id1` and `id2` are object IDs.
 
+### `::asciiCore::getCollision id1 id2;`
+It estimates velocity vectors after collision. `id1` and `id2` are object IDs.
+
+### `::asciiCore::step;`
+
 ###
