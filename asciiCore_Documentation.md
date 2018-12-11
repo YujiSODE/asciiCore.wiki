@@ -63,9 +63,9 @@ These command return total of environmental acceleration in the horizontal or ve
 It defines an object and returns its ID. 
 - `char`: an object character
 - `rho`: object density
-- `xy0`: a list of initial object position with format of `{x y}`
-- `v0`: a list of initial object velocities with format of `{vx vy}`
-- `a0`: a list of initial object accelerations with format of `{ax ay}`
-- `cr`: coefficient of restitution
+- `xy0`: a list of initial object position with format of `{x y}`; default value is `{0.0 0.0}`.
+- `v0`: a list of initial object velocities with format of `{vx vy}`; default value is `{0.0 0.0}`.
+- `a0`: a list of initial object accelerations with format of `{ax ay}`; default value is `{0.0 0.0}`.
+- `cr`: coefficient of restitution; default value is `1.0`.
 
 ####
