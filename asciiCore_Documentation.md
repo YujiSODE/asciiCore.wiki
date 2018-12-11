@@ -38,4 +38,12 @@ Command `::asciiCore::setObject` can define an object and returns object ID. Com
 Command `::asciiCore::run` runs simulation using defined objects. Map data can be cleared using command `::asciiCore::clear`. Simulated result can be output as a single JavaScript file using command `::asciiCore::output_JS`.
 
 ## 3. Commands
-`::asciiCore::clear;`: it clears map data.  
+###
+#### `::asciiCore::clear;`
+It clears map data.
+
+#### `::asciiCore::getMap;`
+It returns the current map data.
+
+#### `::asciiCore::xCoord x;` and `::asciiCore::yCoord y;`
+It returns horizontal and vertical coordinates. `x` and `y` are numbers.
