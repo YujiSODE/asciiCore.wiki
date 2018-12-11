@@ -102,4 +102,10 @@ It resets size and scales for map, and removes all objects.
 ### `::asciiCore::objectInfo ?idList?;`
 It returns object information as a list. Information of all objects are returned if ID list is omitted. `idList` is a list of object IDs.
 
-### 
+### `::asciiCore::run ?n? ?delay?;`
+It runs simulation. `n` is model simulated for n-1 time steps, i.e., 0th step is the initial step. `delay`: delay in milliseconds with default value of `250`
+
+### `::asciiCore::preview ?delay?;`
+It shows simulation result. `delay` is delay in milliseconds with default value of 250.
+
+###
