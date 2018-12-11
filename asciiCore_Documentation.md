@@ -38,27 +38,26 @@ Command `::asciiCore::setObject` can define an object and returns object ID. Com
 Command `::asciiCore::run` runs simulation using defined objects. Map data can be cleared using command `::asciiCore::clear`. Simulated result can be output as a single JavaScript file using command `::asciiCore::output_JS`.
 
 ## 3. Commands
-###
-#### `::asciiCore::clear;`
+### `::asciiCore::clear;`
 It clears map.
 
-#### `::asciiCore::getMap;`
+### `::asciiCore::getMap;`
 It returns the current map.
 
-#### `::asciiCore::xCoord x;` and `::asciiCore::yCoord y;`
+### `::asciiCore::xCoord x;` and `::asciiCore::yCoord y;`
 These command return horizontal or vertical coordinates. `x` and `y` are numbers.
 
-#### `::asciiCore::plot id;`
+### `::asciiCore::plot id;`
 It plots an object on map using object ID. `id` is object ID.
 
-#### `::asciiCore::setEnvX name value;` and `::asciiCore::setEnvY name value;`
+### `::asciiCore::setEnvX name value;` and `::asciiCore::setEnvY name value;`
 These command set environmental acceleration in the horizontal or vertical directions.  
 `name` is name of an environmental acceleration. `value` is value of the acceleration.
 
-#### `::asciiCore::getEnvX;` and `::asciiCore::getEnvY;`
+### `::asciiCore::getEnvX;` and `::asciiCore::getEnvY;`
 These command return total of environmental acceleration in the horizontal or vertical direction
 
-#### `::asciiCore::setObject char rho ?xy0? ?v0? ?a0? ?cr?;`
+### `::asciiCore::setObject char rho ?xy0? ?v0? ?a0? ?cr?;`
 It defines an object and returns its ID. 
 - `char`: an object character
 - `rho`: object density
@@ -67,14 +66,19 @@ It defines an object and returns its ID.
 - `a0`: a list of initial object accelerations with format of `{ax ay}`; default value is `{0.0 0.0}`.
 - `cr`: coefficient of restitution; default value is `1.0`.
 
-#### `::asciiCore::setIsolated id;`
+### `::asciiCore::setIsolated id;`
 It makes given object isolated from collision. `id` is object ID. This command returns used object ID.
 
-#### `::asciiCore::unsetIsolated id;`
+### `::asciiCore::unsetIsolated id;`
 It unsets isolation attribute of given object. `id` is object ID. This command returns used object ID.
 
-#### `::asciiCore::setFree id;`
+### `::asciiCore::setFree id;`
 It makes given object free from environmental accelerations. `id` is object ID. This command returns used object ID.
 
-#### `::asciiCore::unsetFree id;`
+### `::asciiCore::unsetFree id;`
 It unsets free attribute of given object. `id` is object ID. This command returns used object ID.
+
+### `::asciiCore::remove ?idList?;`
+It removes objects with given ID list. All objects are removed if ID list is omitted.
+
+###
