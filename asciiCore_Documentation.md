@@ -106,6 +106,7 @@ It returns object information as a list. Information of all objects are returned
 It runs simulation. `n` is model simulated for n-1 time steps, i.e., 0th step is the initial step. `delay`: delay in milliseconds with default value of `250`
 
 ### `::asciiCore::preview ?delay?;`
-It shows simulation result. `delay` is delay in milliseconds with default value of 250.
+It shows log of simulation result. `delay` is delay in milliseconds with default value of 250.
 
-###
+### `::asciiCore::output_JS ?name?;`
+It outputs log as JavaScript code. `name` is a name for output JavaScript function with default value of "asciiCore[numbers]"
