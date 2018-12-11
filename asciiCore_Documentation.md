@@ -88,5 +88,12 @@ It returns if there is collision. Returned value is true when there is collision
 It estimates velocity vectors after collision. `id1` and `id2` are object IDs.
 
 ### `::asciiCore::step;`
+It calculates next step.
+
+### `::asciiCore::resize w h;`
+It resizes map size. `w` and `h` are new width and height for the map.
+
+### `::asciiCore::setScales dw dh;`
+It sets new unit scales for map. `dw` and `dh` are positive numbers for map scales.
 
 ###
