@@ -46,11 +46,10 @@ It clears map.
 It returns the current map.
 
 #### `::asciiCore::xCoord x;` and `::asciiCore::yCoord y;`
-These command return horizontal or vertical coordinates.  
-`x` and `y` are numbers.
+These command return horizontal or vertical coordinates. `x` and `y` are numbers.
 
 #### `::asciiCore::plot id;`
-It plots an object on map using object ID.
+It plots an object on map using object ID. `id` is object ID.
 
 #### `::asciiCore::setEnvX name value;` and `::asciiCore::setEnvY name value;`
 These command set environmental acceleration in the horizontal or vertical directions.  
@@ -68,4 +67,14 @@ It defines an object and returns its ID.
 - `a0`: a list of initial object accelerations with format of `{ax ay}`; default value is `{0.0 0.0}`.
 - `cr`: coefficient of restitution; default value is `1.0`.
 
-####
+#### `::asciiCore::setIsolated id;`
+It makes given object isolated from collision. `id` is object ID. This command returns used object ID.
+
+#### `::asciiCore::unsetIsolated id;`
+It unsets isolation attribute of given object. `id` is object ID. This command returns used object ID.
+
+#### `::asciiCore::setFree id;`
+It makes given object free from environmental accelerations. `id` is object ID. This command returns used object ID.
+
+#### `::asciiCore::unsetFree id;`
+It unsets free attribute of given object. `id` is object ID. This command returns used object ID.
