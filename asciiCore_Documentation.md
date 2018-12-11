@@ -79,6 +79,9 @@ It makes given object free from environmental accelerations. `id` is object ID. 
 It unsets free attribute of given object. `id` is object ID. This command returns used object ID.
 
 ### `::asciiCore::remove ?idList?;`
-It removes objects with given ID list. All objects are removed if ID list is omitted.
+It removes objects with given ID list. All objects are removed if ID list is omitted. `idList` is a list of object IDs.
+
+### `::asciiCore::ifCollision id1 id2;`
+It returns if there is collision. Returned value is true when there is collision. `id1` and `id2` are object IDs.
 
 ###
