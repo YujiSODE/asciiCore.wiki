@@ -59,4 +59,13 @@ These command set environmental acceleration in the horizontal or vertical direc
 #### `::asciiCore::getEnvX;` and `::asciiCore::getEnvY;`
 These command return total of environmental acceleration in the horizontal or vertical direction
 
+#### `::asciiCore::setObject char rho ?xy0? ?v0? ?a0? ?cr?;`
+It defines an object and returns its ID. 
+- `char`: an object character
+- `rho`: object density
+- `xy0`: a list of initial object position with format of `{x y}`
+- `v0`: a list of initial object velocities with format of `{vx vy}`
+- `a0`: a list of initial object accelerations with format of `{ax ay}`
+- `cr`: coefficient of restitution
+
 ####
