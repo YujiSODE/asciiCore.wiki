@@ -96,4 +96,10 @@ It resizes map size. `w` and `h` are new width and height for the map.
 ### `::asciiCore::setScales dw dh;`
 It sets new unit scales for map. `dw` and `dh` are positive numbers for map scales.
 
-###
+### `::asciiCore::reset;`
+It resets size and scales for map, and removes all objects.
+
+### `::asciiCore::objectInfo ?idList?;`
+It returns object information as a list. Information of all objects are returned if ID list is omitted. `idList` is a list of object IDs.
+
+### 
