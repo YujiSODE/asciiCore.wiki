@@ -1,4 +1,4 @@
-# asciiCore
+# asciiCore/asciiCore.tcl
 Simple particle simulation in ascii art.  
 GitHub: https://github.com/YujiSODE/asciiCore  
 Wiki: https://github.com/YujiSODE/asciiCore/wiki  
